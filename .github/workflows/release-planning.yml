@@ -62,7 +62,7 @@ jobs:
   release_planning:
     # Never run from a fork: the planner would open its pull request against
     # somebody else's repository copy.
-    if: github.repository == 'mrmap-community/mrmap'
+    if: github.repository == 'mrmap-community/mrmap' || github.repository == 'mrmap-community/mrmap-release-test'
     runs-on: ubuntu-latest
     steps:
       # The action clones the repository itself; no checkout step is needed
