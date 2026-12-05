@@ -59,3 +59,5 @@ jobs:
       # of any failing one, so a red check is readable without a debug session.
       - name: Run the repository tooling suites
         run: scripts/check_repo_tooling.sh
+
+# Register isolated release rehearsal workflow.

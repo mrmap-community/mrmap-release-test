@@ -92,3 +92,5 @@ jobs:
             --title "$PR_TITLE" \
             --body-file /tmp/pr-body.txt \
             --commits-json /tmp/pr-commits.json
+
+# Register isolated release rehearsal workflow.
