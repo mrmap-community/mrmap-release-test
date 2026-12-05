@@ -140,3 +140,5 @@ jobs:
             backend/task-perf/detect-*.json
             backend/task-perf/detect-*.txt
             backend/task-perf/*__*.json
+
+# Register isolated release rehearsal workflow.

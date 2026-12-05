@@ -32,3 +32,5 @@ jobs:
           fi
 
           echo "Branch policy validated."
+
+# Register isolated release rehearsal workflow.

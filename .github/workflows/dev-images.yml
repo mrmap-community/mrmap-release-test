@@ -264,3 +264,5 @@ jobs:
           labels: |
             org.opencontainers.image.revision=${{ github.sha }}
             io.github.mrmap.dependency-fingerprint=${{ steps.image_id.outputs.fp }}
+
+# Register isolated release rehearsal workflow.

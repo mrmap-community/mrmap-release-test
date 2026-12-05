@@ -87,3 +87,5 @@ jobs:
           # Empty by ordinary runs; a workflow_dispatch may name the reviewed
           # explicit version here.
           release-as: ${{ inputs.release_as }}
+
+# Register isolated release rehearsal workflow.

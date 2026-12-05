@@ -204,3 +204,5 @@ jobs:
           name: documentation-portal
           path: docs/build/html
           retention-days: 14
+
+# Register isolated release rehearsal workflow.

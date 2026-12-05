@@ -241,3 +241,5 @@ jobs:
           path: |
             release-version.json
             release-upgrade.json
+
+# Register isolated release rehearsal workflow.

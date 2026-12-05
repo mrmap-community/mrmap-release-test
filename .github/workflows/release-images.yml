@@ -551,3 +551,5 @@ jobs:
             exit 1
           fi
           echo "$IMAGE@$digest carries org.opencontainers.image.revision=$CANDIDATE_SHA"
+
+# Register isolated release rehearsal workflow.

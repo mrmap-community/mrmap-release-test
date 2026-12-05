@@ -598,3 +598,5 @@ jobs:
             -Dsonar.externalIssuesReportPaths=reports/orm-lint/orm-issues.json
             -Dsonar.qualitygate.wait=true
             ${{ inputs.sha != '' && format('-Dsonar.branch.name=master -Dsonar.scm.revision={0}', inputs.sha) || '' }}
+
+# Register isolated release rehearsal workflow.
