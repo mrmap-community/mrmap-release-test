@@ -86,7 +86,7 @@ jobs:
           cache-to: type=gha,scope=backend-dev,mode=min
 
   backend-dev-publish:
-    if: github.repository == 'mrmap-community/mrmap' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+    if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
     name: backend-dev-publish
     runs-on: ubuntu-latest
     timeout-minutes: 40
@@ -202,7 +202,7 @@ jobs:
           cache-to: type=gha,scope=frontend-dev,mode=min
 
   frontend-dev-publish:
-    if: github.repository == 'mrmap-community/mrmap' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+    if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
     name: frontend-dev-publish
     runs-on: ubuntu-latest
     timeout-minutes: 30
