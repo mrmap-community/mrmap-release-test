@@ -403,4 +403,3 @@ jobs:
           gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --verify-tag \
             --target "$MERGE_COMMIT" --title "$TAG" --notes-file "$RUNNER_TEMP/release-notes.md"
 
-# Register isolated release rehearsal workflow.
